@@ -233,3 +233,10 @@ h1,h2,h3{line-height:1.25;color:var(--navy);font-weight:800}
   .brand{font-size:15px;gap:8px;letter-spacing:0}
   .brand .logo-mark{width:28px;height:28px}
 }
+
+/* ---------- FAQ 专区 ---------- */
+.faq-list{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 28px;box-shadow:var(--shadow)}
+.faq-item h2{font-size:18px;margin-bottom:10px;color:var(--navy)}
+.faq-item h2 .q{color:var(--teal);margin-right:6px}
+.faq-item p{color:var(--muted);font-size:15.5px}

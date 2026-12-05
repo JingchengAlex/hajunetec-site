@@ -1,0 +1,28 @@
+# JINGCHENG TECHNOLOGY CO., LTD (HAJUNETEC)
+
+> 佛山市菁程科技有限公司 / JINGCHENG TECHNOLOGY CO., LTD is a manufacturer of core electrical components for smart bathroom mirrors: touch controllers, smart switches, power supplies, and mirror defogging film. ODM/OEM customization. Located in Shunde District, Foshan, Guangdong, China; serving brand customers worldwide.
+
+## Key Pages
+- [Home](https://www.hajunetec.com/): company overview, core products, applications
+- [Products](https://www.hajunetec.com/products.html): four product lines with specifications
+- [About](https://www.hajunetec.com/about.html): company profile and values
+- [Contact](https://www.hajunetec.com/contact.html): contact details and inquiry form
+- [FAQ](https://www.hajunetec.com/faq.html): frequently asked questions
+
+## Products
+- [Touch Controller](https://www.hajunetec.com/products.html#touch): capacitive touch, dimming/color tuning, defogging linkage
+- [Smart Switch](https://www.hajunetec.com/products.html#switch): touch/sensor switches for bathroom control
+- [Power Supply](https://www.hajunetec.com/products.html#power): constant voltage/current, waterproof design
+- [Defogging Film](https://www.hajunetec.com/products.html#film): heating film for fast mirror defogging
+
+## Company
+- Legal name: 佛山市菁程科技有限公司
+- English name: JINGCHENG TECHNOLOGY CO., LTD
+- Brand: HAJUNETEC
+- Address: 502, Building E, 41 Fengxiang Road, Shunde District, Foshan City, Guangdong, China
+- Email: Alex@hajunetec.com
+- Tel / WhatsApp: +86 132 1757 5425
+
+## Notes
+- Languages: Chinese (default) and English. English pages end with "-en.html".
+- AI crawlers are allowed. See robots.txt.
