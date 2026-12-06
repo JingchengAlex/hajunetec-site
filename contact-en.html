@@ -75,26 +75,30 @@
       <div class="form-card reveal">
         <h2 style="font-size:22px;margin-bottom:6px">Send a Message</h2>
         <p style="color:var(--muted);font-size:15px;margin-bottom:22px">Please fill in the form below and we will contact you as soon as possible.</p>
-        <form id="contactForm">
+        <form id="contactForm" action="https://formsubmit.co/ajax/alex@hajunetec.com" method="POST">
+          <input type="hidden" name="_subject" value="Website inquiry - www.hajunetec.com">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
           <div class="form-row">
-            <div class="form-group"><label for="name">Name *</label><input id="name" type="text" placeholder="Your name" required></div>
-            <div class="form-group"><label for="phone">Phone *</label><input id="phone" type="tel" placeholder="Your phone" required></div>
+            <div class="form-group"><label for="name">Name *</label><input id="name" name="name" type="text" placeholder="Your name" required></div>
+            <div class="form-group"><label for="phone">Phone *</label><input id="phone" name="phone" type="tel" placeholder="Your phone" required></div>
           </div>
           <div class="form-row">
-            <div class="form-group"><label for="email">Email</label><input id="email" type="email" placeholder="Your email (optional)"></div>
+            <div class="form-group"><label for="email">Email *</label><input id="email" name="email" type="email" placeholder="Your email" required></div>
             <div class="form-group">
               <label for="interest">Product of Interest</label>
-              <select id="interest">
+              <select id="interest" name="interest">
                 <option>Touch Controller</option><option>Smart Switch</option><option>Power Supply</option><option>Defogging Film</option><option>Integrated Solution</option>
               </select>
             </div>
           </div>
-          <div class="form-group"><label for="message">Message</label><textarea id="message" placeholder="Please describe your needs, such as specifications, quantity and customization requirements."></textarea></div>
+          <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" placeholder="Please describe your needs, such as specifications, quantity and customization requirements."></textarea></div>
           <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
-          <button type="submit" class="btn btn-primary">Submit</button>
+          <button type="submit" class="btn btn-primary" data-label="Submit" data-loading="Sending…">Submit</button>
           <button type="button" id="waSend" class="btn" style="background:#25D366;border-color:#25D366;color:#fff">Send via WhatsApp</button>
         </div>
-          <div id="formOk" class="form-note" style="display:none;color:var(--teal-dark);font-weight:700">✓ Thank you for your message. We'll get back to you soon! (Demo — activates once a backend is connected.)</div>
+          <div id="formOk" class="form-note" style="display:none;color:var(--teal-dark);font-weight:700">✓ Thank you for your message. We'll get back to you soon!</div>
+          <div id="formErr" class="form-note" style="display:none;color:#d33;font-weight:700">Failed to send. Please try again later, or contact us via WhatsApp / email below.</div>
         </form>
       </div>
     </div>

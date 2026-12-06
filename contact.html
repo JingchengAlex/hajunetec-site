@@ -75,26 +75,30 @@
       <div class="form-card reveal">
         <h2 style="font-size:22px;margin-bottom:6px">在线留言</h2>
         <p style="color:var(--muted);font-size:15px;margin-bottom:22px">请填写以下信息，我们会尽快与您联系。</p>
-        <form id="contactForm">
+        <form id="contactForm" action="https://formsubmit.co/ajax/alex@hajunetec.com" method="POST">
+          <input type="hidden" name="_subject" value="官网留言 - www.hajunetec.com">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
           <div class="form-row">
-            <div class="form-group"><label for="name">姓名 *</label><input id="name" type="text" placeholder="您的姓名" required></div>
-            <div class="form-group"><label for="phone">电话 *</label><input id="phone" type="tel" placeholder="您的电话" required></div>
+            <div class="form-group"><label for="name">姓名 *</label><input id="name" name="name" type="text" placeholder="您的姓名" required></div>
+            <div class="form-group"><label for="phone">电话 *</label><input id="phone" name="phone" type="tel" placeholder="您的电话" required></div>
           </div>
           <div class="form-row">
-            <div class="form-group"><label for="email">邮箱</label><input id="email" type="email" placeholder="您的邮箱（选填）"></div>
+            <div class="form-group"><label for="email">邮箱 *</label><input id="email" name="email" type="email" placeholder="您的邮箱" required></div>
             <div class="form-group">
               <label for="interest">感兴趣的产品</label>
-              <select id="interest">
+              <select id="interest" name="interest">
                 <option>触摸控制器</option><option>智能开关</option><option>电源供应器</option><option>镜子除雾膜</option><option>综合方案</option>
               </select>
             </div>
           </div>
-          <div class="form-group"><label for="message">留言内容</label><textarea id="message" placeholder="请描述您的需求，如产品规格、数量、定制要求等"></textarea></div>
+          <div class="form-group"><label for="message">留言内容</label><textarea id="message" name="message" placeholder="请描述您的需求，如产品规格、数量、定制要求等"></textarea></div>
           <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
-          <button type="submit" class="btn btn-primary">提交留言</button>
+          <button type="submit" class="btn btn-primary" data-label="提交留言" data-loading="发送中…">提交留言</button>
           <button type="button" id="waSend" class="btn" style="background:#25D366;border-color:#25D366;color:#fff">发送到 WhatsApp</button>
         </div>
-          <div id="formOk" class="form-note" style="display:none;color:var(--teal-dark);font-weight:700">✓ 感谢您的留言，我们会尽快与您联系！（当前为演示，接入后端后生效）</div>
+          <div id="formOk" class="form-note" style="display:none;color:var(--teal-dark);font-weight:700">✓ 感谢您的留言，我们会尽快与您联系！</div>
+          <div id="formErr" class="form-note" style="display:none;color:#d33;font-weight:700">发送失败，请稍后重试，或直接使用下方 WhatsApp / 邮箱联系我们。</div>
         </form>
       </div>
     </div>

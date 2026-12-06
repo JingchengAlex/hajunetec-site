@@ -37,15 +37,34 @@
     revealEls.forEach(function (el) { el.classList.add('in'); });
   }
 
-  // 联系表单（前端演示：替换为真实后端后删除此提示）
+  // 联系表单 → FormSubmit 邮件发送
   var form = document.getElementById('contactForm');
   if (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
+      var action = form.getAttribute('action') || '';
       var ok = document.getElementById('formOk');
-      if (ok) { ok.style.display = 'block'; }
-      form.reset();
-      setTimeout(function () { if (ok) ok.style.display = 'none'; }, 5000);
+      var err = document.getElementById('formErr');
+      var btn = form.querySelector('button[type="submit"]');
+      if (!action) { if (ok) ok.style.display = 'block'; form.reset(); return; }
+      var label = btn ? btn.getAttribute('data-label') : '';
+      if (btn) { btn.disabled = true; btn.textContent = btn.getAttribute('data-loading') || '…'; }
+      fetch(action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+        .then(function (r) { return r.json(); })
+        .then(function (res) {
+          if (btn) { btn.disabled = false; btn.textContent = label; }
+          if (res && res.success) {
+            if (ok) ok.style.display = 'block';
+            if (err) err.style.display = 'none';
+            form.reset();
+          } else {
+            if (err) err.style.display = 'block';
+          }
+        })
+        .catch(function () {
+          if (btn) { btn.disabled = false; btn.textContent = label; }
+          if (err) err.style.display = 'block';
+        });
     });
   }
 
